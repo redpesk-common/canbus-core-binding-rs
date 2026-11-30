@@ -1,0 +1,16 @@
+type: books
+books:
+  - id: canbus-core-binding-rs
+    title: CAN Rust binding
+    description: SocketCAN and DBC-based services for AFB v4
+    chapters:
+      - name: Architecture presentation
+        url: docs/architecture.md
+      - name: Installation and configuration
+        url: docs/configuration.md
+      - name: API reference
+        url: docs/api-reference.md
+      - name: DBC integration
+        url: docs/dbc-integration.md
+      - name: Multiplexing example
+        url: docs/multiplexing-example.md
